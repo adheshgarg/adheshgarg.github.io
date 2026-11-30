@@ -52,6 +52,9 @@
   .proj { border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; }
   .proj a { font-weight: 600; text-decoration: none; }
   .proj p { margin: 4px 0 0; font-size: 0.9rem; color: var(--muted); }
+  .pubs { padding-left: 20px; }
+  .pubs li { margin: 8px 0; font-size: 0.93rem; }
+  .cites { color: var(--muted); font-size: 0.82rem; white-space: nowrap; }
   .todo { background: #fff3c4; color: #5c4400; padding: 0 4px; border-radius: 3px; }
   footer { text-align: center; color: var(--muted); font-size: 0.8rem; margin-top: 20px; }
   @media (max-width: 600px) { main { padding: 28px 20px; } body { padding: 16px; } }
@@ -73,6 +76,7 @@
       <div class="contact">
         <span>📍 Seattle, WA</span>
         <a href="https://github.com/adheshgarg">github.com/adheshgarg</a>
+        <a href="https://scholar.google.com/citations?user=xsu2suMAAAAJ&amp;hl=en">Google Scholar</a>
         <a href="#"><span class="todo">linkedin.com/in/…</span></a>
         <span class="todo">your.email@example.com</span>
       </div>
@@ -99,15 +103,29 @@
 
   <h2>Education</h2>
   <div class="item">
-    <div class="item-head"><strong class="todo">Degree — University</strong><span class="when todo">20XX – 20XX</span></div>
+    <div class="item-head"><strong><span class="todo">Degree</span> — University at Buffalo, SUNY</strong><span class="when todo">20XX – 20XX</span></div>
+  </div>
+  <div class="item">
+    <div class="item-head"><strong><span class="todo">Degree</span> — IIIT Bhubaneswar</strong><span class="when todo">20XX – 20XX</span></div>
   </div>
 
   <h2>Skills</h2>
   <div class="chips">
     <span>Python</span><span>Java</span><span>Spring Boot</span><span>Microservices</span>
     <span>Docker</span><span>Kubernetes / EKS</span><span>AWS</span><span>Amazon SageMaker</span>
-    <span>Distributed ML Training</span>
+    <span>Distributed ML Training</span><span>Deep Learning</span><span>Computer Vision</span>
+    <span>Image Processing</span><span>CUDA / GPU Computing</span><span>Parallel Computing</span>
   </div>
+
+  <h2>Publications</h2>
+  <p class="sub" style="margin-top:-6px">68 citations · h-index 5 · <a href="https://scholar.google.com/citations?user=xsu2suMAAAAJ&amp;hl=en">Google Scholar</a></p>
+  <ol class="pubs">
+    <li><strong>A. Garg</strong>, D. Gupta, S. Saxena, P. P. Sahadev. “Validation of Random Dataset Using an Efficient CNN Model Trained on MNIST Handwritten Dataset.” <em>6th International Conference on Signal Processing and Integrated Networks (SPIN)</em>, IEEE, 2019. <span class="cites">36 citations</span></li>
+    <li>S. Saxena, <strong>A. Garg</strong>, P. Mohapatra. “Advanced Approaches for Medical Image Segmentation.” In <em>Application of Biomedical Engineering in Neuroscience</em>, pp. 153–172, 2019. <span class="cites">12 citations</span></li>
+    <li>S. Saxena, S. Paul, <strong>A. Garg</strong>, A. Saikia, A. Datta. “Deep Learning in Computational Neuroscience.” In <em>Challenges and Applications for Implementing Machine Learning in Computer Vision</em>, 2020. <span class="cites">7 citations</span></li>
+    <li><strong>A. Garg</strong>, D. Gupta, P. P. Sahadev, S. Saxena. “Comprehensive Analysis of the Uses of GPU and CUDA in Soft-Computing Techniques.” <em>6th International Conference on Signal Processing and Integrated Networks (SPIN)</em>, IEEE, 2019. <span class="cites">6 citations</span></li>
+    <li>P. Mishra, <strong>A. Garg</strong>, D. Gupta, M. Tuteja, P. Sinha, S. Saxena. “Review on Brain Tumor Segmentation: Hard and Soft Computing Approaches.” <em>International Conference on Image Processing and Capsule Networks (ICIPCN)</em>, pp. 190–200, 2020.</li>
+  </ol>
 
   <h2>Projects &amp; Achievements</h2>
   <div class="projects">
