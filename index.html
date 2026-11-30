@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Adhesh Garg — Resume</title>
-<meta name="description" content="Adhesh Garg — Software Engineer at AWS, Seattle. Machine learning infrastructure, Amazon SageMaker.">
+<meta name="description" content="Adhesh Garg — Software Engineer II at AWS (Amazon SageMaker Training), Seattle. Large-scale ML training infrastructure and distributed systems.">
 <style>
   :root {
     --bg: #fafaf8; --paper: #ffffff; --ink: #1c1c1e; --muted: #5f6368;
@@ -32,36 +32,37 @@
     padding-bottom: 28px; border-bottom: 1px solid var(--line); }
   header img { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; }
   h1 { margin: 0; font-size: 2.1rem; letter-spacing: -0.02em; line-height: 1.1; }
-  .role { margin: 4px 0 10px; color: var(--muted); font-size: 1.05rem; }
+  .role { margin: 4px 0 10px; color: var(--muted); font-size: 1.02rem; }
   .contact { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 0.9rem; }
   .contact a, .contact span { color: var(--ink); text-decoration: none; }
   .contact a:hover { color: var(--accent); }
   h2 { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.12em;
     color: var(--accent); margin: 34px 0 14px; }
-  .item { margin-bottom: 20px; }
-  .item-head { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .item { margin-bottom: 22px; }
+  .item-head { display: flex; justify-content: space-between; gap: 4px 12px; flex-wrap: wrap; }
   .item-head strong { font-size: 1rem; }
   .when { color: var(--muted); font-size: 0.88rem; white-space: nowrap; }
   .sub { color: var(--muted); font-size: 0.92rem; }
   ul { margin: 6px 0 0; padding-left: 18px; }
-  li { margin: 3px 0; }
+  li { margin: 4px 0; }
   a { color: var(--accent); }
-  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
-  .chips span { background: var(--chip); border-radius: 999px; padding: 3px 12px; font-size: 0.86rem; }
-  .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; }
-  .proj { border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; }
-  .proj a { font-weight: 600; text-decoration: none; }
-  .proj p { margin: 4px 0 0; font-size: 0.9rem; color: var(--muted); }
+  .skills { display: grid; grid-template-columns: max-content 1fr; gap: 10px 18px; align-items: baseline; }
+  .skills dt { font-weight: 600; font-size: 0.9rem; }
+  .skills dd { margin: 0; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chips span { background: var(--chip); border-radius: 999px; padding: 2px 11px; font-size: 0.85rem; }
   .pubs { padding-left: 20px; }
   .pubs li { margin: 8px 0; font-size: 0.93rem; }
   .cites { color: var(--muted); font-size: 0.82rem; white-space: nowrap; }
-  .todo { background: #fff3c4; color: #5c4400; padding: 0 4px; border-radius: 3px; }
   footer { text-align: center; color: var(--muted); font-size: 0.8rem; margin-top: 20px; }
-  @media (max-width: 600px) { main { padding: 28px 20px; } body { padding: 16px; } }
+  @media (max-width: 600px) {
+    main { padding: 28px 20px; } body { padding: 16px; }
+    .skills { grid-template-columns: 1fr; gap: 4px; } .skills dd { margin-bottom: 10px; }
+  }
   @media print {
     body { background: #fff; padding: 0; }
     main { border: 0; padding: 0; max-width: none; }
-    footer, .noprint { display: none; }
+    footer { display: none; }
     a { color: inherit; text-decoration: none; }
   }
 </style>
@@ -72,50 +73,71 @@
     <img src="https://avatars.githubusercontent.com/u/26255863?v=4" alt="Adhesh Garg">
     <div>
       <h1>Adhesh Garg</h1>
-      <div class="role">Software Engineer · Amazon Web Services</div>
+      <div class="role">Software Engineer · Large-Scale ML Training Infrastructure · Distributed Systems</div>
       <div class="contact">
         <span>📍 Seattle, WA</span>
-        <a href="https://github.com/adheshgarg">github.com/adheshgarg</a>
+        <a href="https://www.linkedin.com/in/adhesh-garg-40b15613a">LinkedIn</a>
+        <a href="https://github.com/adheshgarg">GitHub</a>
         <a href="https://scholar.google.com/citations?user=xsu2suMAAAAJ&amp;hl=en">Google Scholar</a>
-        <a href="#"><span class="todo">linkedin.com/in/…</span></a>
-        <span class="todo">your.email@example.com</span>
       </div>
     </div>
   </header>
 
   <h2>Summary</h2>
-  <p><span class="todo">Replace with 2–3 lines:</span> Software engineer at AWS building machine learning infrastructure for Amazon SageMaker, including the SageMaker Training Toolkit and the SageMaker HyperPod CLI for managing distributed training jobs on EKS-orchestrated clusters. Background in Java microservices and Python.</p>
+  <p>Software engineer with 4+ years building the distributed infrastructure that trains large machine-learning models on Amazon SageMaker. I work on SageMaker Training's job scheduling and capacity systems, most recently designing a real-time queuing and capacity-allocation system that matches customer training jobs to accelerator capacity as it becomes available. Hands-on ownership of large-scale training systems, scheduling, fault tolerance, and operational excellence. Published researcher in deep learning and computer vision.</p>
 
   <h2>Experience</h2>
   <div class="item">
-    <div class="item-head"><strong>Software Engineer — Amazon Web Services (SageMaker)</strong><span class="when todo">20XX – Present</span></div>
-    <div class="sub">Seattle, WA</div>
+    <div class="item-head"><strong>Software Engineer II — Amazon SageMaker Training, AWS</strong><span class="when">Apr 2025 – Present</span></div>
+    <div class="sub">Seattle, WA · Scheduling &amp; capacity</div>
     <ul>
-      <li>Contributor to <a href="https://github.com/aws/sagemaker-hyperpod-cli">SageMaker HyperPod CLI</a>, a tool for managing training jobs on SageMaker HyperPod clusters orchestrated by Amazon EKS.</li>
-      <li>Contributor to <a href="https://github.com/aws/sagemaker-training-toolkit">SageMaker Training Toolkit</a>, used to train ML models inside Docker containers on Amazon SageMaker.</li>
-      <li class="todo">Add an impact bullet with a number (latency, scale, customers, cost…)</li>
+      <li>Own core services that enterprises use to launch large-scale model-training jobs across thousands of accelerators.</li>
+      <li>Designed and shipped a real-time queuing and capacity-allocation system that matches every training job to accelerator capacity as it frees up, maximizing utilization and eliminating stalled or starved jobs.</li>
+      <li>Built an automated leaked-resource cleanup system, recovering millions of dollars in annual infrastructure costs while reducing operational toil.</li>
+      <li>Primary on-call for SageMaker Training (99.9%+ availability); resolved critical incidents for large enterprise customers and cut time-to-recovery 35% through preventive monitoring and automation.</li>
+      <li>Mentored 2 engineers on distributed-systems design and led code reviews that raised design consistency across the team.</li>
     </ul>
   </div>
   <div class="item">
-    <div class="item-head"><strong class="todo">Previous Role — Company</strong><span class="when todo">20XX – 20XX</span></div>
-    <ul><li class="todo">What you built and its impact</li></ul>
+    <div class="item-head"><strong>Software Engineer — Amazon SageMaker Training, AWS</strong><span class="when">Jun 2022 – Mar 2025</span></div>
+    <div class="sub">Seattle, WA · Distributed training platform</div>
+    <ul>
+      <li>Designed and shipped 4 major training-platform releases end-to-end, driving 150% year-over-year adoption growth across 80+ enterprise customers.</li>
+      <li>Built distributed systems supporting 1,000+ concurrent training jobs at &lt;100 ms control-plane latency, resilient to the node and hardware failures common in large training clusters.</li>
+      <li>Wrote Python automation for cluster operations that eliminated ~20 hours/month of manual effort.</li>
+      <li>Defined SLOs and built observability dashboards for proactive detection of training-cluster issues.</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="item-head"><strong>Software Developer — Engati (Conversational AI Platform)</strong><span class="when">Aug 2020 – Dec 2020</span></div>
+    <ul>
+      <li>Redesigned the search query pipeline with Solr, Spark, and Hadoop, cutting search latency 60% for 500K+ users.</li>
+      <li>Architected a unified authentication system across 3 product lines with Spring Boot, eliminating 15+ hours/week of cross-team integration work.</li>
+    </ul>
   </div>
 
   <h2>Education</h2>
   <div class="item">
-    <div class="item-head"><strong><span class="todo">Degree</span> — University at Buffalo, SUNY</strong><span class="when todo">20XX – 20XX</span></div>
+    <div class="item-head"><strong>M.S., Computer Science — University at Buffalo, SUNY</strong><span class="when">May 2022</span></div>
+    <div class="sub">Coursework: Computer Vision, Computational Vision, Computer Architecture, Information Retrieval, Advanced Image Encryption</div>
   </div>
   <div class="item">
-    <div class="item-head"><strong><span class="todo">Degree</span> — IIIT Bhubaneswar</strong><span class="when todo">20XX – 20XX</span></div>
+    <div class="item-head"><strong>B.Tech., Computer Science — IIIT Bhubaneswar, India</strong><span class="when">May 2020</span></div>
   </div>
 
   <h2>Skills</h2>
-  <div class="chips">
-    <span>Python</span><span>Java</span><span>Spring Boot</span><span>Microservices</span>
-    <span>Docker</span><span>Kubernetes / EKS</span><span>AWS</span><span>Amazon SageMaker</span>
-    <span>Distributed ML Training</span><span>Deep Learning</span><span>Computer Vision</span>
-    <span>Image Processing</span><span>CUDA / GPU Computing</span><span>Parallel Computing</span>
-  </div>
+  <dl class="skills">
+    <dt>ML Infrastructure</dt>
+    <dd class="chips"><span>Distributed training</span><span>Job scheduling</span><span>Capacity allocation</span><span>GPU / accelerator clusters</span><span>Fault tolerance</span><span>Kubernetes</span><span>Microservices</span></dd>
+    <dt>Cloud</dt>
+    <dd class="chips"><span>AWS</span><span>SageMaker</span><span>EC2</span><span>S3</span><span>Lambda</span><span>DynamoDB</span></dd>
+    <dt>Languages</dt>
+    <dd class="chips"><span>Python</span><span>Java</span><span>C++</span><span>Scala</span><span>C#</span></dd>
+    <dt>Data &amp; Search</dt>
+    <dd class="chips"><span>SQL</span><span>NoSQL</span><span>Elasticsearch</span><span>Solr</span><span>Spark</span><span>Hadoop</span><span>Spring Boot</span></dd>
+    <dt>Research</dt>
+    <dd class="chips"><span>Deep Learning</span><span>Computer Vision</span><span>Image Processing</span><span>CUDA / GPU Computing</span></dd>
+  </dl>
 
   <h2>Publications</h2>
   <p class="sub" style="margin-top:-6px">68 citations · h-index 5 · <a href="https://scholar.google.com/citations?user=xsu2suMAAAAJ&amp;hl=en">Google Scholar</a></p>
@@ -126,8 +148,7 @@
     <li><strong>A. Garg</strong>, D. Gupta, P. P. Sahadev, S. Saxena. “Comprehensive Analysis of the Uses of GPU and CUDA in Soft-Computing Techniques.” <em>6th International Conference on Signal Processing and Integrated Networks (SPIN)</em>, IEEE, 2019. <span class="cites">6 citations</span></li>
     <li>P. Mishra, <strong>A. Garg</strong>, D. Gupta, M. Tuteja, P. Sinha, S. Saxena. “Review on Brain Tumor Segmentation: Hard and Soft Computing Approaches.” <em>International Conference on Image Processing and Capsule Networks (ICIPCN)</em>, pp. 190–200, 2020.</li>
   </ol>
-
 </main>
-<footer>Hosted on GitHub Pages · <a href="https://github.com/adheshgarg/adheshgarg.github.io">source</a></footer>
+<footer>Hosted on GitHub Pages</footer>
 </body>
 </html>
