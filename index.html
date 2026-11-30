@@ -54,10 +54,18 @@
   .pubs { padding-left: 20px; }
   .pubs li { margin: 8px 0; font-size: 0.93rem; }
   .cites { color: var(--muted); font-size: 0.82rem; white-space: nowrap; }
+  .post { display: flex; gap: 16px; align-items: center; text-decoration: none; color: var(--ink);
+    border: 1px solid var(--line); border-radius: 8px; padding: 10px; }
+  .post:hover { border-color: var(--accent); }
+  .post img { width: 160px; height: 90px; object-fit: cover; border-radius: 5px; flex-shrink: 0; background: #08090c; }
+  .post-text { display: flex; flex-direction: column; gap: 2px; }
+  .post-text strong { font-size: 1rem; }
+  .post:hover strong { color: var(--accent); }
   footer { text-align: center; color: var(--muted); font-size: 0.8rem; margin-top: 20px; }
   @media (max-width: 600px) {
     main { padding: 28px 20px; } body { padding: 16px; }
     .skills { grid-template-columns: 1fr; gap: 4px; } .skills dd { margin-bottom: 10px; }
+    .post { flex-direction: column; align-items: stretch; } .post img { width: 100%; height: auto; aspect-ratio: 16 / 9; }
   }
   @media print {
     body { background: #fff; padding: 0; }
@@ -95,7 +103,6 @@
       <li>Designed and shipped a real-time queuing and capacity-allocation system that matches every training job to accelerator capacity as it frees up, maximizing utilization and eliminating stalled or starved jobs.</li>
       <li>Built an automated leaked-resource cleanup system, recovering millions of dollars in annual infrastructure costs while reducing operational toil.</li>
       <li>Primary on-call for SageMaker Training (99.9%+ availability); resolved critical incidents for large enterprise customers and cut time-to-recovery 35% through preventive monitoring and automation.</li>
-      <li>Mentored 2 engineers on distributed-systems design and led code reviews that raised design consistency across the team.</li>
     </ul>
   </div>
   <div class="item">
@@ -148,6 +155,15 @@
     <li><strong>A. Garg</strong>, D. Gupta, P. P. Sahadev, S. Saxena. “Comprehensive Analysis of the Uses of GPU and CUDA in Soft-Computing Techniques.” <em>6th International Conference on Signal Processing and Integrated Networks (SPIN)</em>, IEEE, 2019. <span class="cites">6 citations</span></li>
     <li>P. Mishra, <strong>A. Garg</strong>, D. Gupta, M. Tuteja, P. Sinha, S. Saxena. “Review on Brain Tumor Segmentation: Hard and Soft Computing Approaches.” <em>International Conference on Image Processing and Capsule Networks (ICIPCN)</em>, pp. 190–200, 2020.</li>
   </ol>
+
+  <h2>Blog</h2>
+  <a class="post" href="blog/galilean-moons.html">
+    <img src="blog/images/2-hero-clean.jpg" alt="Jupiter with its four Galilean moons" width="1600" height="900" loading="lazy">
+    <span class="post-text">
+      <strong>Galileo's moons over Seattle</strong>
+      <span class="sub">All four Galilean moons from Seattle, checked against Galileo's 1610 notes · Oct 2023</span>
+    </span>
+  </a>
 </main>
 <footer>Hosted on GitHub Pages</footer>
 <script src="https://m3npetfcs6vvxenesvy3cv6ali0digds.lambda-url.us-east-2.on.aws/t.js" async></script>

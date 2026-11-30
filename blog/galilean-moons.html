@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Galileo's Moons over Seattle — Adhesh Garg</title>
+<meta name="description" content="All four Galilean moons photographed from Seattle on 29 October 2023, identified and compared with Galileo's 1610 observations.">
+<meta property="og:title" content="Galileo's Moons over Seattle">
+<meta property="og:description" content="All four Galilean moons from Seattle, compared with Galileo's 1610 observations.">
+<meta property="og:image" content="https://adheshgarg.github.io/blog/images/2-hero-clean.jpg">
+<style>
+  :root {
+    --bg: #fafaf8; --ink: #1c1c1e; --muted: #5f6368; --line: #e4e2dd; --accent: #b4541c;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #141414; --ink: #ececec; --muted: #a1a1a6; --line: #333; --accent: #f0915a; color-scheme: dark; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 17px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+    padding: 40px 16px 56px;
+  }
+  article { max-width: 720px; margin: 0 auto; }
+  .back { font-size: 0.9rem; color: var(--muted); text-decoration: none; }
+  .back:hover { color: var(--accent); }
+  h1 { font-size: 2.1rem; line-height: 1.2; letter-spacing: -0.02em; margin: 24px 0 8px; }
+  .meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 24px; }
+  p { margin: 0 0 16px; }
+  figure { margin: 26px -40px; }
+  figure img { width: 100%; height: auto; display: block; border-radius: 8px; background: #08090c; }
+  figcaption { color: var(--muted); font-size: 0.85rem; margin-top: 8px; padding: 0 40px; }
+  ul { padding-left: 22px; margin: 0 0 16px; }
+  li { margin: 5px 0; }
+  .note { color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--line); padding-top: 14px; margin-top: 32px; }
+  @media (max-width: 800px) { figure { margin: 22px 0; } figcaption { padding: 0; } h1 { font-size: 1.75rem; } }
+</style>
+</head>
+<body>
+<article>
+  <a class="back" href="../">← Adhesh Garg</a>
+
+  <h1>Galileo's moons over Seattle</h1>
+  <div class="meta">29 October 2023 · Seattle, WA · Shot on my 8-inch Dobsonian with a ZWO ASI camera</div>
+
+  <figure>
+    <img src="images/1-hero-labeled.jpg" alt="Jupiter as a bright disk with four round moons around it, labeled Callisto and Ganymede on the left, Io and Europa on the right." width="1600" height="900">
+    <figcaption>Jupiter with Io, Europa, Ganymede and Callisto, 9:39–9:43 PM PDT. Captured with my 8-inch Dobsonian and ZWO ASI120MC-S camera; 70 frames of 0.1 s.</figcaption>
+  </figure>
+
+  <p>On the evening of 29 October 2023, Jupiter stood 35° above Seattle's east-southeast horizon, days from its brightest point of the year. All four of its largest moons, the ones Galileo discovered in 1610, were in view.</p>
+
+  <p>A single 0.1-second frame already shows the moons, but it is grainy. Lining up 70 frames on Jupiter and averaging them removes most of the noise.</p>
+
+  <figure>
+    <img src="images/4-before-after.jpg" alt="Side by side: one grainy raw frame of Jupiter and its moons, and the smoother image made from 70 frames." width="1600" height="534">
+    <figcaption>Left: one raw frame. Right: 70 frames aligned and averaged.</figcaption>
+  </figure>
+
+  <p>Each moon was identified by computing its position for that moment and comparing it with the image:</p>
+  <ul>
+    <li><strong>Io and Europa</strong> on one side, Europa 1.91× as far out as Io (measured: 1.90×).</li>
+    <li><strong>Ganymede and Callisto</strong> close together on the far side, offset north–south.</li>
+    <li><strong>Ganymede</strong> about 2.6× brighter than Callisto (measured: 2.7×).</li>
+  </ul>
+
+  <figure>
+    <img src="images/3-then-and-now.jpg" alt="Diagram comparing computed positions of the four moons on 13 January 1610 and on 29 October 2023." width="1600" height="760">
+    <figcaption>Computed positions: Galileo's first view of all four (13 January 1610, Padua) and the Seattle image.</figcaption>
+  </figure>
+
+  <p>The same calculation, run back to January 1610, matches Galileo's notes. On 7 January he saw "two stars east, one west", since Io and Europa were too close to separate. On 8 January all three were west, which showed they travel with Jupiter. On 13 January he saw all four for the first time.</p>
+
+  <p>The arrangement never repeats exactly. Io, Europa and Ganymede are locked in a 4:2:1 orbital rhythm, so those three can never all line up in a straight line with Jupiter at the same time.</p>
+
+  <p class="note">Positions from the method in Meeus, <em>Astronomical Algorithms</em>, ch. 44. Galileo's observations from <em>Sidereus Nuncius</em> (1610).</p>
+  <a class="back" href="../">← Back to resume</a>
+</article>
+<script src="https://m3npetfcs6vvxenesvy3cv6ali0digds.lambda-url.us-east-2.on.aws/t.js" async></script>
+</body>
+</html>
